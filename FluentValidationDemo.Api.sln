@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentValidationDemo.Api", "FluentValidationDemo.Api\FluentValidationDemo.Api.csproj", "{A24AF399-2E68-4757-A9B6-6BB1FE7506B3}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "fluentvalidationdemo.fullstack.client", "FluentValidationDemo.FullStack\fluentvalidationdemo.fullstack.client\fluentvalidationdemo.fullstack.client.esproj", "{B90308FE-4A68-FCD9-8DC1-72FDA98CFC27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A24AF399-2E68-4757-A9B6-6BB1FE7506B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A24AF399-2E68-4757-A9B6-6BB1FE7506B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A24AF399-2E68-4757-A9B6-6BB1FE7506B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A24AF399-2E68-4757-A9B6-6BB1FE7506B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B90308FE-4A68-FCD9-8DC1-72FDA98CFC27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B90308FE-4A68-FCD9-8DC1-72FDA98CFC27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B90308FE-4A68-FCD9-8DC1-72FDA98CFC27}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{B90308FE-4A68-FCD9-8DC1-72FDA98CFC27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B90308FE-4A68-FCD9-8DC1-72FDA98CFC27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B90308FE-4A68-FCD9-8DC1-72FDA98CFC27}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8F9C05C8-1D44-4C2A-9E33-E657E861688A}
+	EndGlobalSection
+EndGlobal
